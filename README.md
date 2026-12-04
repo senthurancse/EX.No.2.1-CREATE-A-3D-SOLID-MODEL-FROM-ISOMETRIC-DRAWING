@@ -11,61 +11,54 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE
+To create this 3D camera-like solid model in Autodesk Fusion 360, follow this step-by-step procedure based on the dimensions in the isometric drawing:
 
- ### STEP-1:  Start the sketch command
+### 1. Create the Main Rectangular Body
 
-   Select Sketch > Create Sketch.
+1. Click Create Sketch and select the Front (XZ) Plane.
+2. Select Create > Rectangle > Center Rectangle (or 2-Point Rectangle).
+3. Draw a rectangle measuring 100 mm (length) by 60 mm (height) and click Finish Sketch. (Note: The total height is 60 mm, though the upper 10 mm section is marked separately on the right side).
+4. Select Extrude (`E`), choose the rectangular profile, set the distance to 30 mm (depth/width), and click OK.
 
- ### STEP-2:  Select the Sketch Plane
+ ### 2. Create the Front Cylindrical Lens
 
-   Select the Front (XZ) Plane
+1. Click Create Sketch and select the front flat face (100 mm × 60 mm) of the main rectangular block.
+2. Select Create > Circle > Center Diameter Circle.
+3. Place the center at the midpoint of the front face (50 mm from the left/right edges, 30 mm from the top/bottom edges) and enter a diameter of **50 mm** ($\varnothing 50$).
+4. Click Finish Sketch.
+5. Select Extrude (`E`), select the circle profile, set the extrusion distance to 20 mm outward, ensure the operation is set to Join, and click OK.
 
-### STEP-3: Create a Rectangle 
 
-   1.	Select Sketch > Rectangle > Center Rectangle.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the rectangle.
-   4.	Type the Tab button and enter the values 100 mm and 60mm for the width and height respectively.
-   5.	Click again to place the rectangle.
-   6.	Click Finish Sketch after completing.
+### 3. Create the Top-Right Circular Button
 
- ### STEP-4: Extrude Rectangle in XZ Plane
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 30mm. 
-   5.	Press ENTER to accept the value.
+1. Click Create Sketch and select the top flat surface (100 mm × 30 mm) of the main body.
+2. Select Create > Circle > Center Diameter Circle.
+3. Position the center 15 mm from the right edge and 15 mm from the front/back edges (centered width-wise).
+4. Set the circle diameter to 20 mm ($\varnothing 20$) and click Finish Sketch.
+5. Select **Extrude (`E`)**, select the circle, set the height to **5 mm** upward, set Operation to **Join**, and click **OK**.
 
- ### STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
- ### STEP-6: Select the Sketch Plane
-   Select the FRON SURFACE of rectangular block 
- ### STEP-7: Create a CIRCLE 
-   1.	Select Sketch >CIRCLE  > CENTER CIRCLE.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the CIRCLE.
-   4.	Type the Tab button and enter the value DIA 100mm .
-   5.	Click again to place the circle.
-   6.	Click Finish Sketch after completing.
 
- ### STEP-8:  Extrude CIRCLE 
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 20mm. 
-   5.	Press ENTER to accept the value.
+### 4. Create the Top-Left Square Button
 
- ### STEP-9: Start the sketch command
-   Select Sketch > Create Sketch.
-   
- ### STEP-10: Select the Sketch Plane
-   Select the TOP SURFACE OF RECTANGLE.
-   
- ### STEP-11: Create a line
-	1.Select Line command.
-	2. Draw the projections in the diagram 
-	3. Click Finish Sketch.
-	4. extrude the sketch.
+1. Click Create Sketch on the same top flat surface of the main body (or reuse the previous sketch).
+2. Select Create > Rectangle > Center Rectangle.
+3. Place the center 15 mm from the left edge and 15 mm from the front/back edges.
+4. Set the dimensions to 10 mm × 10 mm (derived from the surrounding 15 mm offsets across the 30 mm width: $30 - 15 - 5 - 5$ or standard 10 mm square) and click Finish Sketch.
+5. Select Extrude (`E`), select the square profile, extrude upward by 5 mm (Join), and click OK.
+
+
+### 5. Create the Center Trapezoidal Viewfinder / Prism
+
+1. Click Create Sketch and select the top flat surface of the main body.
+2. Draw a rectangle positioned 35 mm from the right edge (and 35 mm from the left edge, making it 30 mm long) spanning the full 30 mm depth of the block.
+3. Click Finish Sketch.
+4. Select Extrude (`E`), select this central rectangular profile, and extrude it upward by 10 mm (Join).
+5. To create the 45° angled sides:
+6. Select Modify > Chamfer.
+7. Click both the left top edge and right top edge (the 30 mm edges running front-to-back) of the newly extruded center block.
+8. Set the Chamfer Type to Distance and Angle, enter a distance of 10 mm and an angle of 45°, and click OK.
+
+
 
 ## INPUT
 
