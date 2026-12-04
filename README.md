@@ -61,6 +61,10 @@ To create this 3D camera-like solid model in Autodesk Fusion 360, follow this st
 
 
 ## INPUT
+![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
+
+
+## SKETCH
 
 <img width="826" height="748" alt="Screenshot 2026-12-03 211428" src="https://github.com/user-attachments/assets/12fbe46b-0c01-4be7-bbf5-6f62ce957a54" />
 <img width="915" height="627" alt="Screenshot 2026-12-03 211355" src="https://github.com/user-attachments/assets/fcf4a3c1-bb49-4806-b98e-11898952562e" />
